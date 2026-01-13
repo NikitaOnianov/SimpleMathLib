@@ -1,0 +1,13 @@
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\bin\Release\net10.0\SimpleMathLib.deps.json
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\bin\Release\net10.0\SimpleMathLib.dll
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\bin\Release\net10.0\SimpleMathLib.pdb
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\obj\Release\net10.0\SimpleMathLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\obj\Release\net10.0\SimpleMathLib.AssemblyInfoInputs.cache
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\obj\Release\net10.0\SimpleMathLib.AssemblyInfo.cs
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\obj\Release\net10.0\SimpleMathLib.csproj.CoreCompileInputs.cache
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\obj\Release\net10.0\SimpleMathLib.dll
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\obj\Release\net10.0\refint\SimpleMathLib.dll
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\obj\Release\net10.0\SimpleMathLib.pdb
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\obj\Release\net10.0\ref\SimpleMathLib.dll
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\bin\Release\net10.0\SimpleMathLib.xml
+C:\Users\VivoBook 15X\Desktop\SimpleMathLib\SimpleMathLib\obj\Release\net10.0\SimpleMathLib.xml

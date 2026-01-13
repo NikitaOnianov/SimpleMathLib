@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SimpleMathLib</name>
+    </assembly>
+    <members>
+        <member name="T:SimpleMathLib.FactorialHelper">
+            <summary>
+            Вспомогательный класс для вычисления факториала числа.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.FactorialHelper.Factorial(System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.FactorialHelper.FactorialBig(System.Int32)" -->
+        <member name="T:SimpleMathLib.ArithmeticGeometricHelpers">
+            <summary>
+            Вспомогательные методы для работы с арифметическими и геометрическими прогрессиями:
+            проверка, генерация, частные суммы.
+            </summary>
+        </member>
+        <member name="M:SimpleMathLib.ArithmeticGeometricHelpers.IsArithmeticSequence(System.Collections.Generic.IReadOnlyList{System.Double})">
+            <summary>
+            Проверяет, является ли последовательность арифметической прогрессией.
+            </summary>
+            <param name="sequence">Последовательность чисел.</param>
+            <returns>true, если последовательность — арифметическая прогрессия; иначе false.</returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.ArithmeticGeometricHelpers.GenerateArithmeticProgression(System.Double,System.Double,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.ArithmeticGeometricHelpers.GenerateGeometricProgression(System.Double,System.Double,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.ArithmeticGeometricHelpers.SumOfInfiniteGeometricProgression(System.Double,System.Double)" -->
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.ArithmeticGeometricHelpers.SumOfSquares(System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.ArithmeticGeometricHelpers.SumOfCubes(System.Int32)" -->
+        <member name="T:SimpleMathLib.SeriesCalculator">
+            <summary>
+            Класс для вычисления сумм стандартных числовых рядов.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.SeriesCalculator.SumOfArithmeticProgression(System.Double,System.Double,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.SeriesCalculator.SumOfGeometricProgression(System.Double,System.Double,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:SimpleMathLib.SeriesCalculator.SumOfSeries(System.Func{System.Int32,System.Double},System.Int32)" -->
+    </members>
+</doc>
